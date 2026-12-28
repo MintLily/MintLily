@@ -1,10 +1,10 @@
-<h1 align="center">Hi 👋, I'm Lily</h1>
+<h1 align="center">Hei 👋, jeg er Lily</h1>
 <h3 align="center">Your local questionable programmer</h3>
 
 <p align="center">
 	<a href="https://MintLily.lgbt" target="_blank"><img alt="Main Website" src="https://img.shields.io/website?label=MintLily.lgbt&style=for-the-badge&url=https%3A%2F%2FMintLily.lgbt" /></a>
-	<!--<a href="https://mintylabs.dev" target="_blank"><img alt="Secondary Website" src="https://img.shields.io/website?label=mintylabs.dev&style=for-the-badge&url=https%3A%2F%2Fmintylabs.dev" /></a>
-	<a href="https://mili.lgbt" target="_blank"><img alt="Carrd" src="https://img.shields.io/website?label=mili.lgbt&style=for-the-badge&url=https%3A%2F%2Fmili.lgbt" /></a>-->
+	<a href="https://mintylabs.dev" target="_blank"><img alt="Secondary Website" src="https://img.shields.io/website?label=mintylabs.dev&style=for-the-badge&url=https%3A%2F%2Fmintylabs.dev" /></a>
+	<!--<a href="https://mili.lgbt" target="_blank"><img alt="Carrd" src="https://img.shields.io/website?label=mili.lgbt&style=for-the-badge&url=https%3A%2F%2Fmili.lgbt" /></a>-->
 	<br>
 	<a href="https://discord.com/users/167335587488071682" target="_blank"><img alt="Discord" src="https://img.shields.io/static/v1?label=Discord&message=mintlily&style=for-the-badge&logo=appveyor&color=7289DA&logo=Discord" /></a>
 	<a href="https://mili.lgbt/pronouns/@MintLily" target="_blank"><img alt="Pronouns: they / she" src="https://img.shields.io/static/v1?label=Pronouns&message=they%20/%20she&color=E6A1FF&style=for-the-badge" /></a>
