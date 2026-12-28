@@ -7,7 +7,7 @@
 	<a href="https://mili.lgbt" target="_blank"><img alt="Carrd" src="https://img.shields.io/website?label=mili.lgbt&style=for-the-badge&url=https%3A%2F%2Fmili.lgbt" /></a>-->
 	<br>
 	<a href="https://discord.com/users/167335587488071682" target="_blank"><img alt="Discord" src="https://img.shields.io/static/v1?label=Discord&message=mintlily&style=for-the-badge&logo=appveyor&color=7289DA&logo=Discord" /></a>
-	<a href="https://mili.lgbt/pronouns/@MintLily" target="_blank"><img alt="Pronouns: she/her" src="https://img.shields.io/static/v1?label=Pronouns&message=she/her&color=E6A1FF&style=for-the-badge" /></a>
+	<a href="https://mili.lgbt/pronouns/@MintLily" target="_blank"><img alt="Pronouns: they / she" src="https://img.shields.io/static/v1?label=Pronouns&message=they%20/%20she&color=E6A1FF&style=for-the-badge" /></a>
 </p>
 
 <p>
